@@ -24,9 +24,9 @@
 | **Package Guard CLI** | The same dependency check for GitLab, Bitbucket, Jenkins, CircleCI and pre-commit, with text, JSON, SARIF and CycloneDX output. | [slf-package-guard](https://github.com/slfguardian/slf-package-guard) · [npm](https://www.npmjs.com/package/slf-package-guard) |
 | **Claude Code plugin** | Plugin marketplace that connects Claude Code to the hosted SLF Guardian MCP server, with a skill that describes when to call each check. | [slf-guardian-plugins](https://github.com/slfguardian/slf-guardian-plugins) |
 | **Vercel AI SDK tools** | The six SLF Guardian checks as tools for the Vercel AI SDK. | [slf-guardian-ai-sdk](https://github.com/slfguardian/slf-guardian-ai-sdk) · [npm](https://www.npmjs.com/package/@slfguardian/ai-sdk) |
-| **LangChain and CrewAI tools** | The six SLF Guardian checks as tools for LangChain and CrewAI agents. | [langchain-slfguardian](https://github.com/slfguardian/langchain-slfguardian) |
+| **LangChain and CrewAI tools** | The six SLF Guardian checks as tools for LangChain and CrewAI agents. | [langchain-slfguardian](https://github.com/slfguardian/langchain-slfguardian) · [PyPI](https://pypi.org/project/langchain-slfguardian/) |
 
-Package Guard plans: [slfguardian.com/package-guard](https://slfguardian.com/package-guard) · API reference: [slfguardian.com/api](https://slfguardian.com/api)
+**Plans (one API key works across Security API, MCP server and Package Guard):** Free ($0, 500 checks/month) · **Starter** ($9/month, 2,000 checks — [subscribe via Polar](https://buy.polar.sh/polar_cl_HrAM4nYxKI1GIO4cCxioS6yPQVaPfHAQ2UNGB4P5xaC)) · **Team** ($19/month, 10,000 checks — [subscribe via Polar](https://buy.polar.sh/polar_cl_nvGicOsZUjkHvuWJ5ZRe5IHUa8XXsosIMmpL713ZAEc)) · Pay-per-call with x402 (USDC on Base). Details: [slfguardian.com/package-guard](https://slfguardian.com/package-guard) · [slfguardian.com/api](https://slfguardian.com/api)
 
 ## Services
 
