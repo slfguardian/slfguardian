@@ -21,6 +21,17 @@ SLF Guardian scans public websites from the outside, without logging in and with
 | **Package Guard** (`package-guard`) | Checks npm, PyPI, Go, Rust, Maven and RubyGems dependencies added or changed in a pull request, including lockfiles, before they are installed; CLI for GitLab, Bitbucket, Jenkins, CircleCI and pre-commit | [slfguardian.com/package-guard](https://slfguardian.com/package-guard) · [github.com/slfguardian/package-guard](https://github.com/slfguardian/package-guard) · [CLI](https://github.com/slfguardian/slf-package-guard) |
 | **Sample Executive & Technical Reports** | Sample PDF reports in English, Turkish, German and French | [slfguardian.com/sample-report](https://slfguardian.com/sample-report) |
 
+## Free external security tools
+
+Single-purpose checkers that run in the browser, with no sign-up. All 14 are listed at [slfguardian.com/tools](https://slfguardian.com/tools).
+
+- [Security Headers Checker](https://slfguardian.com/security-headers-checker)
+- [CSP Header Checker](https://slfguardian.com/csp-header-checker)
+- [SSL/TLS Checker](https://slfguardian.com/ssl-tls-checker)
+- [DMARC Checker](https://slfguardian.com/dmarc-checker)
+- [CORS Header Checker](https://slfguardian.com/cors-header-checker)
+- [Cookie Security Checker](https://slfguardian.com/cookie-security-checker)
+
 **Services:** [Penetration testing](https://slfguardian.com/pentest) · [Periodic external security scanning](https://slfguardian.com/security)
 
 ## Quick start
